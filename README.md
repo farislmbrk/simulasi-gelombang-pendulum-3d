@@ -21,7 +21,7 @@ Simulasi interaktif 3D berbasis fisika harmonik sederhana yang memvisualisasikan
   * **Tombol `R`:** Mengembalikan posisi kamera ke tengah.
   * **Tombol UI:** Ganti Kamera (Depan/Atas), Mode Sinematik, Jeda/Lanjut, Garis On/Off, Lompat Pola (Heliks & Gelombang Ganda), serta Audio Harmonik On/Off.
 
-## 🛠️ Teknologi & Alat Bantu
+##  Teknologi & Alat Bantu
 * **Engine:** Unity 6000.6.6f1 (Built-in Render Pipeline)
 * **Bahasa Pemrograman:** C#
 * **Alat Bantu Pengembangan:** Asisten AI (digunakan sebagai alat bantu penyusunan struktur skrip dan *debugging*, dengan seluruh logika telah ditinjau dan diuji oleh tim).
