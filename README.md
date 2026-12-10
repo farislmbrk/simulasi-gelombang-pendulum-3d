@@ -4,7 +4,7 @@ Simulasi interaktif 3D berbasis fisika harmonik sederhana yang memvisualisasikan
 
 ##  Tautan Proyek
 * **Live Demo (WebGL / itch.io):** [Klik di sini untuk mencoba simulasi](https://farislmbrk.itch.io/simulasi-gelombang-pendulum-3d)
-* **Video Demo (YouTube / Google Drive):** [Klik di sini untuk menonton video demo](ISI_LINK_VIDEO_DEMO)
+* **Video Demo (YouTube / Google Drive):** [Klik di sini untuk menonton video demo](https://youtu.be/3tk4KHECYb8)
 
 ##  Anggota Kelompok & Pembagian Peran
 1. **Faris (`@farislmbrk`)** – *Lead Developer & Fisika Simulasi* (`GerakPendulum.cs`, integrasi sistem, *build* WebGL)
