@@ -2,16 +2,16 @@
 
 Simulasi interaktif 3D berbasis fisika harmonik sederhana yang memvisualisasikan fenomena **Gelombang Pendulum** menggunakan **Unity 6000.6.6f1 (Built-in Render Pipeline)**.
 
-## 🔗 Tautan Proyek
+##  Tautan Proyek
 * **Live Demo (WebGL / itch.io):** [Klik di sini untuk mencoba simulasi](ISI_LINK_ITCH_IO_KALIAN)
 * **Video Demo (YouTube / Google Drive):** [Klik di sini untuk menonton video demo](ISI_LINK_VIDEO_DEMO)
 
-## 👥 Anggota Kelompok & Pembagian Peran
+##  Anggota Kelompok & Pembagian Peran
 1. **Faris (`@farislmbrk`)** – *Lead Developer & Fisika Simulasi* (`GerakPendulum.cs`, integrasi sistem, *build* WebGL)
 2. **Hana Mizu** – *Kamera & Interaksi* (`KameraInteraktif.cs`, `PresetSkenario.cs`, uji coba skenario)
 3. **Ariani** – *UI/UX, Pencahayaan & Aset* (`HUDController.cs`, `PolesVisualDanUI.cs`, *3-point lighting*, material & *normal map*)
 
-## 🎮 Fitur & Kontrol Simulasi
+##  Fitur & Kontrol Simulasi
 * **Pengaturan Parameter Real-Time:** Mengubah nilai percepatan gravitasi ($g$), lebar ayunan (amplitudo), jumlah bola (3–25 bandul), dan kecepatan waktu simulasi.
 * **Preset Skenario Planet:** Perbandingan langsung gravitasi **Bumi** ($9,81\text{ m/s}^2$), **Bulan** ($1,62\text{ m/s}^2$), dan **Jupiter** ($24,79\text{ m/s}^2$).
 * **Kontrol Kamera Interaktif:**
