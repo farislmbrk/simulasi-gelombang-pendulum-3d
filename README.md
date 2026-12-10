@@ -1,9 +1,9 @@
-# Simulasi Gelombang Pendulum 3D (*Pendulum Wave*)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/87d2048b-b560-429b-bb56-a29e27790188" /># Simulasi Gelombang Pendulum 3D (*Pendulum Wave*)
 
 Simulasi interaktif 3D berbasis fisika harmonik sederhana yang memvisualisasikan fenomena **Gelombang Pendulum** menggunakan **Unity 6000.6.6f1 (Built-in Render Pipeline)**.
 
 ##  Tautan Proyek
-* **Live Demo (WebGL / itch.io):** [Klik di sini untuk mencoba simulasi](ISI_LINK_ITCH_IO_KALIAN)
+* **Live Demo (WebGL / itch.io):** [Klik di sini untuk mencoba simulasi]((https://farislmbrk.itch.io/simulasi-gelombang-pendulum-3d))
 * **Video Demo (YouTube / Google Drive):** [Klik di sini untuk menonton video demo](ISI_LINK_VIDEO_DEMO)
 
 ##  Anggota Kelompok & Pembagian Peran
